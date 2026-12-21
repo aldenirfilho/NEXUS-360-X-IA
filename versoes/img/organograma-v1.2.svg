@@ -1,0 +1,47 @@
+<svg viewbox="0 0 1000 640" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Liberation Sans, Arial, sans-serif">
+  <defs><marker id="ar" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="7" markerheight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00C2D1"></path></marker></defs>
+  <!-- humano -->
+  <rect x="330" y="18" width="340" height="66" rx="12" fill="#FFC93C"></rect>
+  <text x="500" y="46" text-anchor="middle" font-size="19" font-weight="700" fill="#0B1F3A">REVISÃO HUMANA</text>
+  <text x="500" y="70" text-anchor="middle" font-size="14" fill="#0B1F3A">Idealizador e profissionais habilitados decidem</text>
+  <line x1="500" y1="84" x2="500" y2="118" stroke="#00C2D1" stroke-width="3" marker-end="url(#ar)"></line>
+  <!-- central -->
+  <rect x="340" y="122" width="320" height="70" rx="12" fill="#00C2D1"></rect>
+  <text x="500" y="152" text-anchor="middle" font-size="21" font-weight="700" fill="#0B1F3A" font-family="Cinzel, DejaVu Serif, serif">NEXUS CENTRAL</text>
+  <text x="500" y="176" text-anchor="middle" font-size="14" fill="#0B1F3A">Coordenação e integração</text>
+  <!-- linhas ativos -->
+  <path d="M500 192V218M170 218H830M170 218V240M500 218V240M830 218V240" stroke="#00C2D1" stroke-width="3" fill="none"></path>
+  <text x="40" y="212" font-size="13" font-weight="700" fill="#00C2D1">NÚCLEOS DE TRABALHO ATIVOS NA FUNDAÇÃO</text>
+  <g font-size="14" text-anchor="middle">
+   <rect x="40" y="240" width="260" height="86" rx="12" fill="#12315a" stroke="#00C2D1" stroke-width="2.5"></rect>
+   <text x="170" y="272" font-size="19" font-weight="700" fill="#fff" font-family="Cinzel, DejaVu Serif, serif">VERITAS</text>
+   <text x="170" y="296" fill="#cfe9ee">Verificação de fontes,</text><text x="170" y="314" fill="#cfe9ee">evidências e lógica</text>
+   <rect x="370" y="240" width="260" height="86" rx="12" fill="#12315a" stroke="#00C2D1" stroke-width="2.5"></rect>
+   <text x="500" y="272" font-size="19" font-weight="700" fill="#fff" font-family="Cinzel, DejaVu Serif, serif">HIPÓCRATES</text>
+   <text x="500" y="296" fill="#cfe9ee">Educação médica baseada</text><text x="500" y="314" fill="#cfe9ee">em evidências, supervisionada</text>
+   <rect x="700" y="240" width="260" height="86" rx="12" fill="#12315a" stroke="#00C2D1" stroke-width="2.5"></rect>
+   <text x="830" y="272" font-size="19" font-weight="700" fill="#fff" font-family="Cinzel, DejaVu Serif, serif">MNEMOSYNE</text>
+   <text x="830" y="296" fill="#cfe9ee">Memória, versões</text><text x="830" y="314" fill="#cfe9ee">e organização do saber</text>
+  </g>
+  <!-- reserva -->
+  <line x1="500" y1="326" x2="500" y2="372" stroke="#6f86a6" stroke-width="2" stroke-dasharray="6 6"></line>
+  <text x="40" y="364" font-size="13" font-weight="700" fill="#9fb2c8">EM RESERVA · ativação por decisão registrada (Art. XIII)</text>
+  <g font-size="13.5" text-anchor="middle" fill="#c9d6e6">
+   <rect x="20" y="380" width="330" height="240" rx="12" fill="none" stroke="#6f86a6" stroke-width="1.5" stroke-dasharray="6 6"></rect>
+   <text x="185" y="406" font-size="14" font-weight="700" fill="#FFC93C">Ética e risco</text>
+   <rect x="40" y="420" width="290" height="56" rx="9" fill="#0f2747"></rect><text x="185" y="443" font-weight="700" fill="#fff">SENTINELA</text><text x="185" y="463">Riscos da IA para a sociedade</text>
+   <rect x="40" y="484" width="290" height="56" rx="9" fill="#0f2747"></rect><text x="185" y="507" font-weight="700" fill="#fff">THEMIS</text><text x="185" y="527">Auditoria ética e direitos humanos</text>
+   <rect x="40" y="548" width="290" height="56" rx="9" fill="#0f2747"></rect><text x="185" y="571" font-weight="700" fill="#fff">GAIA</text><text x="185" y="591">Ambiente e biodiversidade</text>
+
+   <rect x="370" y="380" width="260" height="240" rx="12" fill="none" stroke="#6f86a6" stroke-width="1.5" stroke-dasharray="6 6"></rect>
+   <text x="500" y="406" font-size="14" font-weight="700" fill="#FFC93C">Saber</text>
+   <rect x="390" y="420" width="220" height="56" rx="9" fill="#0f2747"></rect><text x="500" y="443" font-weight="700" fill="#fff">SOPHIA</text><text x="500" y="463">Ciência, filosofia, educação</text>
+   <rect x="390" y="484" width="220" height="56" rx="9" fill="#0f2747"></rect><text x="500" y="507" font-weight="700" fill="#fff">ATLAS</text><text x="500" y="527">História, geografia, economia</text>
+
+   <rect x="650" y="380" width="330" height="240" rx="12" fill="none" stroke="#6f86a6" stroke-width="1.5" stroke-dasharray="6 6"></rect>
+   <text x="815" y="406" font-size="14" font-weight="700" fill="#FFC93C">Criação e sociedade</text>
+   <rect x="670" y="420" width="290" height="56" rx="9" fill="#0f2747"></rect><text x="815" y="443" font-weight="700" fill="#fff">HEFESTO</text><text x="815" y="463">Engenharia e programação</text>
+   <rect x="670" y="484" width="290" height="56" rx="9" fill="#0f2747"></rect><text x="815" y="507" font-weight="700" fill="#fff">HUMANITAS</text><text x="815" y="527">Projetos sociais e inclusão</text>
+   <rect x="670" y="548" width="290" height="56" rx="9" fill="#0f2747"></rect><text x="815" y="571" font-weight="700" fill="#fff">AURORA</text><text x="815" y="591">Arte e narrativa do Realmetaverso</text>
+  </g>
+ </svg>
