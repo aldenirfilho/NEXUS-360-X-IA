@@ -5,7 +5,8 @@ Formato: cada versão traz a data (horário de Sobral, UTC-3), o resumo do que m
 ## [Não publicado]
 
 - Repositório preparado com a v1.3 como texto canônico.
-- **21/12/2026: licenças escolhidas pelo idealizador** (Art. VIII, § 1º), conforme a proposta da v1.3: Carta em CC BY-ND 4.0, conteúdo educativo em CC BY-SA 4.0, ficção e identidade visual do Realmetaverso com direitos reservados. Ver [`LICENSE.md`](LICENSE.md). O texto da Carta continua sendo o da v1.3; a escolha será incorporada ao Art. VIII, § 1º na próxima versão numerada.
+- **21/12/2026: licenças escolhidas pelo idealizador** (Art. VIII, § 1º), conforme a proposta da v1.3: Carta em CC BY-ND 4.0, conteúdo educativo em CC BY-SA 4.0, ficção e identidade visual do Realmetaverso com direitos reservados. Ver [`LICENSE.md`](LICENSE.md). A escolha foi registrada no próprio Art. VIII, § 1º da v1.3, como preenchimento de pendência, sem reabrir a edição.
+- `CARTA.md` e o PDF da v1.3 reimportados dos arquivos atuais, para que repositório, página, PDF e pacote de sincronização tenham exatamente o mesmo texto (Art. XV, § 4º).
 - Ainda a definir: canal oficial, registro de marca.
 
 ## [1.3] · 21/12/2026 · edição Marco 21/12/2026
@@ -14,7 +15,7 @@ Texto final da rodada de consultas às IAs. Arquivo: [`CARTA.md`](CARTA.md) · P
 
 - **Art. V:** Hipócrates "ativo, em preparação" até haver supervisor médico; prazos contam da designação.
 - **Art. VI, § 3º-A:** checklist de 5 minutos da versão breve do protocolo.
-- **Art. VIII, § 1º:** licenças separadas para a carta, o conteúdo educativo e as obras do Realmetaverso (propostas, a definir).
+- **Art. VIII, § 1º:** licenças separadas para a carta, o conteúdo educativo e as obras do Realmetaverso. Preenchido em 21/12/2026 com a decisão do idealizador (CC BY-ND 4.0 / CC BY-SA 4.0 / direitos reservados), sem reabrir a edição.
 - **Art. XIII, § 3º:** proposta de que o idealizador não conte entre os três colaboradores regulares (a definir).
 - **Art. XIII, § 4º, inciso 2:** ressalva para o aviso de pausa e as denúncias de golpe feitos pelos guardiões.
 - **Art. XV, § 0º:** teto de 3 horas semanais do idealizador prevalece sobre todos os prazos; ordem de prioridade.

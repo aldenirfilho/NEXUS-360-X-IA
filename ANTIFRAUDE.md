@@ -14,7 +14,6 @@
 
 ## Texto integral do Artigo XII (sem alterações)
 
-
 O NEXUS COSMOS 360X nunca pede dinheiro, senha ou investimento.
 
 Nenhuma pessoa, perfil, página, grupo ou inteligência artificial está autorizada a pedir, em nome do NEXUS COSMOS 360X, do Ecossistema 360X ou do Realmetaverso:

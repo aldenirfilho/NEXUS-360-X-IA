@@ -198,13 +198,15 @@ As normas de segurança de cada plataforma, os direitos humanos e a legislação
 
 O conhecimento produzido para divulgação pública pelo Ecossistema 360X e pelo Realmetaverso deverá permanecer gratuito e livremente acessível, respeitando direitos autorais, licenças e privacidade.
 
-**§ 1º Licenças.** (v1.3) Nenhum conteúdo será publicado antes que sua licença esteja escolhida pelo idealizador e registrada nesta carta. Cada tipo de obra pode ter licença própria. Propostas: **[A DEFINIR]**
+**§ 1º Licenças.** (v1.3) Nenhum conteúdo será publicado antes que sua licença esteja escolhida pelo idealizador e registrada nesta carta. Cada tipo de obra tem licença própria. **Licenças decididas pelo idealizador em 21/12/2026:**
 
-| Obra                                                 | Licença proposta                           | Por quê                                                                                     |
-|------------------------------------------------------|--------------------------------------------|---------------------------------------------------------------------------------------------|
-| **Esta carta**                                       | CC BY-ND 4.0 (Atribuição-SemDerivações)    | Pode ser copiada e distribuída livremente, mas não alterada, preservando a versão canônica. |
-| **Conteúdo educativo** (Hipócrates, Sophia, Veritas) | CC BY-SA 4.0 (Atribuição-CompartilhaIgual) | Pode ser adaptado, desde que continue aberto.                                               |
-| **Obras do Realmetaverso** (ficção, arte, narrativa) | Escolhida pelo autor de cada obra          | Ficção autoral pode exigir proteção diferente do conhecimento aberto.                       |
+| Obra                                                                     | Licença                                    | Por quê                                                                                                                              |
+|--------------------------------------------------------------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| **Esta carta**                                                           | CC BY-ND 4.0 (Atribuição-SemDerivações)    | Pode ser copiada e distribuída livremente, mas não alterada, preservando a versão canônica.                                          |
+| **Conteúdo educativo** (Hipócrates, Sophia, Veritas)                     | CC BY-SA 4.0 (Atribuição-CompartilhaIgual) | Pode ser adaptado, desde que continue aberto.                                                                                        |
+| **Obras do Realmetaverso** (ficção, arte, narrativa) e identidade visual | Todos os direitos reservados, por enquanto | Ficção autoral e identidade visual exigem proteção diferente do conhecimento aberto; poderão ganhar licença aberta em versão futura. |
+
+As licenças Creative Commons são irrevogáveis para o que já tiver sido publicado sob elas.
 
 A marca "NEXUS COSMOS 360X" e "360X" não é coberta pela licença de conteúdo; seu registro deverá ser avaliado com profissional habilitado. **[A DEFINIR]**
 
@@ -402,17 +404,18 @@ Termos usados pelo pilar da Verdade (Artigo II) e pelo Realmetaverso (Artigo III
 
 Origem: auditorias da v1.2 feitas por várias IAs, coladas pelo idealizador, e decisões dele. Redação de Claude, sob aprovação do idealizador.
 
-| Onde                      | O que mudou                                                                                                    | Origem                           |
-|---------------------------|----------------------------------------------------------------------------------------------------------------|----------------------------------|
-| Art. V e organograma      | Hipócrates "ativo, em preparação" até haver supervisor médico; prazos contam da designação.                    | Gemini e outras IAs revisoras    |
-| Art. VI, § 3º-A           | Checklist de 5 minutos da versão breve.                                                                        | Gemini                           |
-| Art. VIII, § 1º           | Licenças separadas: carta, conteúdo educativo e obras do Realmetaverso (propostas a definir).                  | IAs revisoras                    |
-| Art. XIII, § 3º           | Proposta de que o idealizador não conte entre os três colaboradores regulares (a definir).                     | IAs revisoras                    |
-| Art. XIII, § 4º, inciso 2 | Ressalva do aviso de pausa e das denúncias de golpe feitos pelos guardiões.                                    | IAs revisoras                    |
-| Art. XV, § 0º e metas     | Teto de 3 h prevalece sobre prazos; ordem de prioridade; meta do Hipócrates conta da designação do supervisor. | Várias IAs (tensão 3 h x prazos) |
-| Art. XVI, § 1º            | Definição honesta de sincronização: mesmo texto, mesma versão, sem conexão técnica.                            | Idealizador (marco 21/12)        |
-| Art. XVI, § 1º-A          | Encerramento da rodada de consultas no Marco 21/12/2026; novas sugestões só na revisão anual.                  | Idealizador (21/12)              |
-| Capa e assinatura         | Edição Marco 21/12/2026.                                                                                       | Idealizador                      |
+| Onde                      | O que mudou                                                                                                                                                                                    | Origem                              |
+|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
+| Art. V e organograma      | Hipócrates "ativo, em preparação" até haver supervisor médico; prazos contam da designação.                                                                                                    | Gemini e outras IAs revisoras       |
+| Art. VI, § 3º-A           | Checklist de 5 minutos da versão breve.                                                                                                                                                        | Gemini                              |
+| Art. VIII, § 1º           | Licenças separadas: carta, conteúdo educativo e obras do Realmetaverso (propostas a definir).                                                                                                  | IAs revisoras                       |
+| Art. XIII, § 3º           | Proposta de que o idealizador não conte entre os três colaboradores regulares (a definir).                                                                                                     | IAs revisoras                       |
+| Art. XIII, § 4º, inciso 2 | Ressalva do aviso de pausa e das denúncias de golpe feitos pelos guardiões.                                                                                                                    | IAs revisoras                       |
+| Art. XV, § 0º e metas     | Teto de 3 h prevalece sobre prazos; ordem de prioridade; meta do Hipócrates conta da designação do supervisor.                                                                                 | Várias IAs (tensão 3 h x prazos)    |
+| Art. XVI, § 1º            | Definição honesta de sincronização: mesmo texto, mesma versão, sem conexão técnica.                                                                                                            | Idealizador (marco 21/12)           |
+| Art. XVI, § 1º-A          | Encerramento da rodada de consultas no Marco 21/12/2026; novas sugestões só na revisão anual.                                                                                                  | Idealizador (21/12)                 |
+| Capa e assinatura         | Edição Marco 21/12/2026.                                                                                                                                                                       | Idealizador                         |
+| Art. VIII, § 1º           | Preenchimento de pendência, sem reabrir a edição: Carta em CC BY-ND 4.0, conteúdo educativo em CC BY-SA 4.0, ficção e identidade visual do Realmetaverso com direitos reservados por enquanto. | Decisão do idealizador (21/12/2026) |
 
 Conflito de interesse declarado (Art. XIV): Claude redigiu esta versão e também é um dos respondentes.
 

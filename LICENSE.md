@@ -1,6 +1,6 @@
 # Licenças
 
-Escolhidas pelo idealizador, Aldenir Rocha, em 21/12/2026, conforme a proposta da Carta v1.3 (Art. VIII, § 1º).
+Escolhidas pelo idealizador, Aldenir Rocha, em 21/12/2026, e registradas no Art. VIII, § 1º da Carta v1.3.
 
 | Obra | Licença | O que pode e o que não pode |
 |---|---|---|
