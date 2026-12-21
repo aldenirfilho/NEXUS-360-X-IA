@@ -4,7 +4,9 @@ Formato: cada versão traz a data (horário de Sobral, UTC-3), o resumo do que m
 
 ## [Não publicado]
 
-- Repositório preparado com a v1.3 como texto canônico. Ainda privado: nada é publicado antes de a licença ser escolhida e registrada (Art. VIII, § 1º).
+- Repositório preparado com a v1.3 como texto canônico.
+- **21/12/2026: licenças escolhidas pelo idealizador** (Art. VIII, § 1º), conforme a proposta da v1.3: Carta em CC BY-ND 4.0, conteúdo educativo em CC BY-SA 4.0, ficção e identidade visual do Realmetaverso com direitos reservados. Ver [`LICENSE.md`](LICENSE.md). O texto da Carta continua sendo o da v1.3; a escolha será incorporada ao Art. VIII, § 1º na próxima versão numerada.
+- Ainda a definir: canal oficial, registro de marca.
 
 ## [1.3] · 21/12/2026 · edição Marco 21/12/2026
 

@@ -16,7 +16,7 @@ O NEXUS COSMOS 360X é um **método de trabalho conduzido por pessoas**, com apo
 | [`CHANGELOG.md`](CHANGELOG.md) | Histórico das versões, da v1.0 à v1.3. |
 | [`versoes/`](versoes/) | Versões anteriores preservadas, sem alteração de conteúdo: v1.0, v1.1, v1.2. |
 | [`pdf/`](pdf/) | Retrato assinado de cada versão em PDF (v1.1, v1.2, v1.3). |
-| [`LICENSE.md`](LICENSE.md) | Licença: **ainda a definir** pelo idealizador. |
+| [`LICENSE.md`](LICENSE.md) | Carta em **CC BY-ND 4.0**; conteúdo educativo em **CC BY-SA 4.0**; Realmetaverso com direitos reservados. |
 
 ## Regras do repositório
 
@@ -29,8 +29,13 @@ O NEXUS COSMOS 360X é um **método de trabalho conduzido por pessoas**, com apo
 ## Situação (v1.3)
 
 - **Núcleos ativos:** Nexus Central (coordenação), Veritas, Mnemosyne e Hipócrates (em preparação, sem publicar até haver supervisor médico). Outros 8 em reserva.
-- **A definir pelo idealizador:** licenças, canal oficial, registro de marca, supervisor médico do Hipócrates, responsável pelo Veritas.
+- **Licenças escolhidas em 21/12/2026** (ver `LICENSE.md`).
+- **A definir pelo idealizador:** canal oficial, registro de marca, supervisor médico do Hipócrates, responsável pelo Veritas.
 
 ## Contato oficial
 
 **[A DEFINIR]** Até o canal oficial ser publicado aqui, nenhum perfil, número ou e-mail fala em nome do NEXUS.
+
+---
+
+Carta Magna NEXUS COSMOS 360X © Aldenir Rocha · [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.pt-br)
