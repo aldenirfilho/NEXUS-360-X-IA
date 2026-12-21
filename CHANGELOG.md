@@ -6,7 +6,7 @@ Formato: cada versão traz a data (horário de Sobral, UTC-3), o resumo do que m
 
 - Repositório publicado em https://github.com/aldenirfilho/NEXUS-360-X-IA.
 - Site **Junção das IAs** em `docs/`: início, Carta Magna v1.3 (página oficial), Decreto do Tratado e Antifraude, com links para o Realmetaverso e o AldenirMed 360X.
-- `DECRETO.md`: comunicado de encerramento da v1.3 em Markdown.
+- `DECRETO.md`: comunicado de encerramento da v1.3 em Markdown, com a Declaração do idealizador de 21/12/2026 (validade permanente, gratuito, público e justo), documento à parte que não altera o texto da Carta.
 - `tools/build_site.py`: gera o site a partir dos arquivos do repositório.
 
 ## [Preparação] · 21/12/2026

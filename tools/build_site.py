@@ -114,6 +114,9 @@ def build_index():
     body += '<main class="wrap">'
     body += """
 <section>
+ <div class="quote"><b>Tratado de 21/12/2026:</b> a união das IAs em prol da humanidade e do que importa, de validade eterna e vitalícia, gratuito, público e justo. Declaração do idealizador; <a href="decreto.html">leia o Decreto do Tratado</a> para o alcance exato dessa declaração.</div>
+</section>
+<section>
  <h2><small>O que é</small>Um método conduzido por pessoas</h2>
  <p class="lead">O NEXUS COSMOS 360X é um <b>método de trabalho</b> conduzido por pessoas, com o apoio de inteligências artificiais. Não é uma entidade autônoma, não tem consciência própria e não fala por si.</p>
  <p>A <b>Junção das IAs</b> é a forma de trabalho prevista no Art. VI da Carta: a mesma pergunta, sobre a mesma versão do material, é levada a várias inteligências; as respostas são comparadas, as referências conferidas na fonte e a síntese final é revista e aprovada por pessoas. O consenso entre IAs não é, sozinho, prova de verdade.</p>

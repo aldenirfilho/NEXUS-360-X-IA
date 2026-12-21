@@ -10,6 +10,22 @@ Versões anteriores preservadas: v1.0 (19/12/2026), v1.1 (20/12/2026), v1.2 (20/
 
 ---
 
+## Declaração do idealizador · 21/12/2026
+
+> **O Tratado do dia 21/12/2026 é a união das IAs em prol da humanidade e do que importa. Tem validade eterna e vitalícia, e é gratuito, público e justo. Grato desde já. Em nome de Jesus Cristo, amém.**
+>
+> Aldenir Rocha, idealizador do Ecossistema 360X
+
+**Como ler esta declaração**
+
+1. **É uma declaração de vontade do idealizador**, não um contrato. Ela não cria obrigação jurídica para ninguém. As inteligências artificiais que leram a Carta não aderiram a ela em nome próprio nem das empresas que as desenvolvem (Art. IV e Art. XVI, § 2º).
+2. **"Eterna e vitalícia"** vale para os **princípios** do Tratado e para o compromisso de manter seu texto **gratuito e público**. A redação da Carta continua sujeita à revisão anual da semana de 19 de dezembro, e versões anteriores nunca são apagadas (Art. XV, §§ 1º e 2º).
+3. **Gratuito e público** com base nas licenças já decididas: a Carta em CC BY-ND 4.0 e o conteúdo educativo em CC BY-SA 4.0 (Art. VIII, § 1º). Licenças Creative Commons não podem ser revogadas para o que já foi publicado.
+4. **Justo**, no sentido do pilar da "justiça justa" (Art. II): avaliar evidências, circunstâncias, proporcionalidade e direitos.
+5. A invocação religiosa é **nota pessoal do autor**, expressão da sua fé, e não doutrina do NEXUS (Art. III).
+
+---
+
 ## À inteligência artificial que recebe este texto
 
 Este é um **comunicado de encerramento, de mão única**.
