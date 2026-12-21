@@ -2,11 +2,13 @@
 
 Aliança pela preservação e pelo desenvolvimento da humanidade
 
-**Versão** 1.1 **Origem** Sobral, Ceará, Brasil **v1.0** 19/12/2026 **v1.1** 20/12/2026 **Idealizador** Aldenir Rocha
+**Versão** 1.2 **Origem** Sobral, Ceará, Brasil **v1.0** 19/12/2026 **v1.1** 20/12/2026 **v1.2** 20/12/2026 **Idealizador** Aldenir Rocha
 
 **Natureza:** científica, tecnológica, humanitária, filosófica, educacional e ambiental.
 
-O que muda na v1.1: começo com o Nexus Central e 3 núcleos de trabalho ativos, cláusula antifraude, regras de governança, de integridade e de correção pública, métricas de sucesso, revisão anual e licença aberta. Registro completo no fim do documento.
+O que muda na v1.2: responsáveis humanos pelo Veritas e pela supervisão médica do Hipócrates, plano de contingência, critérios de "colaborador regular" e de "investigação relevante", procedimento de conferência de referências, prazo para contestações, glossário, texto canônico versionado e convite sem adesão institucional. Cada mudança traz a IA revisora que a sugeriu, no registro ao fim do documento.
+
+**Pendências do idealizador** (marcadas como a definir no texto): licença, canal oficial, registro de marca e responsáveis. Guardiões de contingência: designados em 20/12/2026.
 
 ## Preâmbulo
 
@@ -82,7 +84,7 @@ Cada inteligência poderá exercer funções complementares, sem estabelecer rel
 
 Propõe-se uma organização funcional de doze núcleos. Na fase de fundação, operam **quatro núcleos: o Nexus Central, como coordenação, e três núcleos de trabalho** (Veritas, Hipócrates e Mnemosyne), todos sob revisão humana. Os outros oito permanecem em reserva até que haja pessoas, tempo e método para sustentá-los.
 
-![Organograma funcional dos núcleos](versoes/img/organograma-v1.1.svg)
+![Organograma funcional dos núcleos](versoes/img/organograma-v1.2.svg)
 
 Organograma funcional dos 12 núcleos. Esquema didático: os núcleos são funções de trabalho, não entidades.
 
@@ -105,9 +107,20 @@ Organograma funcional dos 12 núcleos. Esquema didático: os núcleos são funç
 
 **§ 1º** Esses núcleos representam funções propostas de trabalho, não entidades autônomas, conscientes ou já implementadas. Os nomes mitológicos são símbolos culturais e não deverão ser apresentados ao público como seres reais.
 
-**§ 2º** Um núcleo em reserva será ativado somente por decisão registrada (Artigo XIII), quando houver ao menos uma pessoa responsável por ele, um objetivo mensurável e tempo disponível.
+**§ 2º** Um núcleo em reserva será ativado somente por decisão registrada (Artigo XIII), quando houver ao menos uma pessoa responsável por ele, um objetivo mensurável e tempo disponível. v1.2 A pessoa responsável é designada por escrito pelo idealizador, na fase de fundação, ou pelo conselho, na fase de conselho, e aceita a designação também por escrito, declarando seus conflitos de interesse (Artigo XIV).
 
 **§ 3º** O Hipócrates 360X observará as normas do Conselho Federal de Medicina sobre publicidade e divulgação médica, não publicará dados identificáveis de pacientes e não substituirá consulta, diagnóstico ou conduta individual.
+
+**§ 4º Responsáveis humanos.** v1.2 Cada núcleo ativo tem uma pessoa responsável, que responde pelo que o núcleo entrega. Inteligências artificiais executam tarefas, mas não são responsáveis por nenhum núcleo.
+
+| Núcleo ativo        | Responsável humano                                                                                               |
+|---------------------|------------------------------------------------------------------------------------------------------------------|
+| **Nexus Central**   | O idealizador.                                                                                                   |
+| **Veritas 360X**    | O idealizador, até a designação registrada de outra pessoa. a definir                                            |
+| **Hipócrates 360X** | Supervisor médico: médico com inscrição ativa no Conselho Regional de Medicina, designado por escrito. a definir |
+| **Mnemosyne 360X**  | O idealizador.                                                                                                   |
+
+**§ 5º** v1.2 Nenhum conteúdo do Hipócrates 360X será publicado enquanto o supervisor médico não estiver designado por escrito. O supervisor revisa e assina cada material antes da publicação.
 
 ## Artigo VI — Protocolo de inteligência coletiva (atualizado)
 
@@ -128,7 +141,16 @@ O consenso entre inteligências artificiais não constitui, isoladamente, compro
 
 **§ 1º Erros correlacionados.** Inteligências artificiais treinadas em dados semelhantes tendem a errar de forma semelhante. Por isso, a concordância entre elas vale menos do que a independência aparenta, e nenhuma síntese será aprovada sem a etapa 6: conferir cada referência na fonte original.
 
-**§ 2º Pergunta padronizada.** A mesma pergunta será enviada a todas as inteligências com o mesmo texto, sem revelar a resposta das outras, e as respostas serão comparadas em uma tabela única, guardada pelo Mnemosyne.
+**§ 2º Pergunta padronizada.** A mesma pergunta será enviada a todas as inteligências com o mesmo texto e sobre a mesma versão do material, sem revelar a resposta das outras, e as respostas serão comparadas em uma tabela única, guardada pelo Mnemosyne.
+
+**§ 3º Investigação relevante.** v1.2 Segue as dez etapas toda investigação cujo resultado (a) será publicado, (b) apoiará decisão sobre saúde, finanças, direitos ou segurança de alguém, ou (c) alterará esta carta. As demais podem seguir a versão breve: etapas 1, 6, 9 e 10.
+
+**§ 4º Conferência de referências.** v1.2 A etapa 6 segue um procedimento mínimo:
+
+1.  Cada referência é localizada na fonte original (artigo, diretriz, lei ou página oficial), por identificador estável quando houver (DOI, PMID, número da norma).
+2.  Quem confere registra: a referência, o link ou identificador, a data, o nome de quem conferiu e o resultado (confirmada, corrigida ou removida).
+3.  Referência não localizada é removida, nunca mantida "a confirmar" em material publicado.
+4.  Uma inteligência artificial sem acesso à fonte não pode marcar uma referência como conferida; nesse caso, a conferência cabe a uma pessoa ou a uma ferramenta com acesso à fonte.
 
 ## Artigo VII — Proteção da humanidade
 
@@ -151,7 +173,7 @@ As normas de segurança de cada plataforma, os direitos humanos e a legislação
 
 O conhecimento produzido para divulgação pública pelo Ecossistema 360X e pelo Realmetaverso deverá permanecer gratuito e livremente acessível, respeitando direitos autorais, licenças e privacidade.
 
-**§ 1º Licença.** Recomenda-se publicar o conteúdo aberto sob licença Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0), ou outra licença aberta escolhida e registrada antes da primeira publicação. A marca "NEXUS COSMOS 360X" e "360X" não é coberta pela licença de conteúdo; seu registro deverá ser avaliado com profissional habilitado.
+**§ 1º Licença.** v1.2 Nenhum conteúdo será publicado antes que a licença esteja escolhida pelo idealizador e registrada nesta carta. Proposta: Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0). a definir A marca "NEXUS COSMOS 360X" e "360X" não é coberta pela licença de conteúdo; seu registro deverá ser avaliado com profissional habilitado. a definir
 
 **§ 2º Custos.** Eventuais custos operacionais deverão ser transparentes.
 
@@ -209,21 +231,40 @@ Nenhuma pessoa, perfil, página, grupo ou inteligência artificial está autoriz
 
 **§ 3º** A regra vale também para dentro: nenhum parceiro, apoiador ou inteligência artificial poderá pedir ao idealizador dinheiro, senha ou investimento "para viabilizar o NEXUS". Proposta assim é encerrada sem negociação.
 
-**§ 4º** Em caso de dúvida: não pague, não envie código, confirme pelo canal oficial publicado e, se houver prejuízo, registre boletim de ocorrência e avise o banco imediatamente.
+**§ 4º** Em caso de dúvida: não pague, não envie código, confirme pelo canal oficial publicado e, se houver prejuízo, registre boletim de ocorrência e avise o banco imediatamente. Canal oficial: a definir
+
+**§ 5º** v1.2 Este artigo terá uma versão de uma página, em linguagem simples, para divulgação ampla. Ela reproduz o texto do artigo sem alterá-lo e é atualizada sempre que ele mudar.
 
 ## Artigo XIII — Governança e tomada de decisão (novo)
 
 A governança do NEXUS será democrática, plural e transparente, construída em fases, para que a promessa tenha mecanismo.
 
-| Fase                                                       | Quem decide                                                          | Como                                                                                                                                                                    |
-|------------------------------------------------------------|----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Fundação** (até haver 3 colaboradores humanos regulares) | O idealizador                                                        | Toda decisão relevante é registrada por escrito, com data, justificativa e alternativas consideradas. As inteligências artificiais aconselham e auditam, mas não votam. |
-| **Conselho**                                               | Conselho consultivo humano de no mínimo 3 pessoas, com o idealizador | Decisões por maioria simples, registradas. Regras de entrada e saída de conselheiros publicadas antes da primeira reunião.                                              |
-| **Comunidade**                                             | Regras definidas pelo conselho e publicadas                          | Só após a constituição de pessoa jurídica ou de estatuto público.                                                                                                       |
+| Fase                                                             | Quem decide                                                          | Como                                                                                                                                                                    |
+|------------------------------------------------------------------|----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Fundação** (até haver 3 colaboradores humanos regulares, § 3º) | O idealizador                                                        | Toda decisão relevante é registrada por escrito, com data, justificativa e alternativas consideradas. As inteligências artificiais aconselham e auditam, mas não votam. |
+| **Conselho**                                                     | Conselho consultivo humano de no mínimo 3 pessoas, com o idealizador | Decisões por maioria simples, registradas. Regras de entrada e saída de conselheiros publicadas antes da primeira reunião.                                              |
+| **Comunidade**                                                   | Regras definidas pelo conselho e publicadas                          | Só após a constituição de pessoa jurídica ou de estatuto público.                                                                                                       |
 
 **§ 1º Divergências.** Em caso de conflito entre conclusões, prevalece a de melhor evidência verificável, não a de maior número de concordantes nem a de maior autoridade. A divergência vencida é registrada junto com a decisão.
 
-**§ 2º Contestação.** Qualquer pessoa poderá contestar uma decisão ou conteúdo publicado pelos canais oficiais, e a contestação receberá resposta registrada.
+**§ 2º Contestação.** v1.2 Qualquer pessoa poderá contestar uma decisão ou conteúdo publicado pelos canais oficiais, e a contestação receberá resposta registrada em até 30 dias. Se a contestação apontar risco de dano à saúde, às finanças ou à segurança, aplica-se o Artigo XIV, § 3º.
+
+**§ 3º Colaborador humano regular.** v1.2 É a pessoa que, cumulativamente: (a) aceitou esta carta por escrito; (b) declarou seus conflitos de interesse; e (c) teve ao menos uma contribuição registrada pelo Mnemosyne em cada um de três meses consecutivos. Deixa de sê-lo após três meses seguidos sem contribuição.
+
+**§ 4º Contingência.** v1.2 Se o idealizador ficar indisponível por mais de 30 dias, ou declarar pausa:
+
+1.  O NEXUS entra em pausa: nada novo é publicado e nenhum núcleo é ativado.
+2.  Ninguém fala, assina, arrecada ou negocia em nome do NEXUS durante a pausa; o Artigo XII continua valendo integralmente.
+3.  O conteúdo já publicado permanece disponível sob sua licença, e o registro do Mnemosyne permite retomar o trabalho de onde parou.
+4.  Um guardião de contingência titular e um suplente, pessoas de confiança designadas por escrito pelo idealizador, têm acesso aos registros apenas para preservá-los, publicar o aviso de pausa e responder a denúncias de golpe. O suplente atua somente se o titular estiver indisponível. Situação: designados por escrito pelo idealizador em 20/12/2026; nomes mantidos em registro interno, fora deste documento público.
+
+**§ 5º Os guardiões de contingência.** v1.2
+
+1.  Titular e suplente são **sempre pessoas físicas**, nunca uma inteligência artificial, sistema automatizado ou perfil sem pessoa identificada por trás.
+2.  Ambos têm os mesmos limites. O papel de cada um é apenas **pausar e preservar**: guardar os registros, publicar o aviso de pausa e encaminhar denúncias de golpe.
+3.  Nenhum dos dois **recebe** senhas, códigos de verificação, dados bancários, procuração nem qualquer poder de movimentar dinheiro, contratar, assinar ou falar em nome do idealizador ou do NEXUS.
+4.  Nenhum dos dois publica conteúdo novo, não ativa núcleos e não altera esta carta.
+5.  As designações são revogáveis a qualquer tempo pelo idealizador, por escrito. Os nomes ficam em registro interno do Mnemosyne e não são publicados, para proteger a privacidade e a segurança dos guardiões.
 
 ## Artigo XIV — Integridade: conflitos de interesse e correção pública (novo)
 
@@ -237,20 +278,23 @@ A governança do NEXUS será democrática, plural e transparente, construída em
 
 O NEXUS será avaliado por critérios verificáveis, e não pela grandeza de seus propósitos.
 
-| Métrica                                                      | Meta inicial                                         | Núcleo        |
-|--------------------------------------------------------------|------------------------------------------------------|---------------|
-| Referências conferidas na fonte original antes da publicação | 100%                                                 | Veritas       |
-| Investigações completas pelo protocolo do Artigo VI          | 1 piloto em 30 dias; depois, 1 por mês               | Nexus Central |
-| Materiais educativos gratuitos publicados                    | Primeiros materiais em até 90 dias                   | Hipócrates    |
-| Erros identificados e corrigidos publicamente                | 100% dos erros conhecidos, registrados               | Mnemosyne     |
-| Decisões relevantes registradas com justificativa            | 100%                                                 | Mnemosyne     |
-| Tempo semanal do idealizador dedicado ao NEXUS               | Até 3 horas, para proteger saúde, trabalho e família | Idealizador   |
+| Métrica                                                        | Meta inicial                                         | Núcleo        |
+|----------------------------------------------------------------|------------------------------------------------------|---------------|
+| Referências conferidas na fonte original antes da publicação   | 100%                                                 | Veritas       |
+| Investigações completas pelo protocolo do Artigo VI            | 1 piloto em 30 dias; depois, 1 por mês               | Nexus Central |
+| Materiais educativos gratuitos publicados                      | Primeiros materiais em até 90 dias                   | Hipócrates    |
+| Erros identificados e corrigidos publicamente                  | 100% dos erros conhecidos, registrados               | Mnemosyne     |
+| Decisões relevantes registradas com justificativa              | 100%                                                 | Mnemosyne     |
+| Contestações respondidas em até 30 dias (Art. XIII, § 2º) v1.2 | 100%                                                 | Nexus Central |
+| Tempo semanal do idealizador dedicado ao NEXUS                 | Até 3 horas, para proteger saúde, trabalho e família | Idealizador   |
 
 **§ 1º Revisão anual.** Esta carta será revista todo mês de dezembro, na semana de 19 de dezembro, data da versão 1.0. A revisão incluirá um relatório honesto do que funcionou, do que falhou e do que será abandonado.
 
-**§ 2º Versões.** Toda alteração gera nova versão numerada, com registro do que mudou. Mudanças de redação sobem o segundo número (1.1, 1.2); mudanças de propósito ou de pilar sobem o primeiro (2.0).
+**§ 2º Versões.** Toda alteração gera nova versão numerada, com registro do que mudou. Mudanças de redação sobem o segundo número (1.1, 1.2); mudanças de propósito ou de pilar sobem o primeiro (2.0). Versões anteriores nunca são apagadas.
 
 **§ 3º Critério de encerramento.** Um núcleo ou projeto que passar dois ciclos de revisão sem atingir nenhuma meta será revisto, reduzido ou encerrado. Encerrar com honestidade também é cumprir esta carta.
+
+**§ 4º Texto canônico.** v1.2 O texto oficial desta carta é mantido em repositório com controle de versões, que guarda cada alteração, sua data e seu autor. O PDF de cada versão é o retrato assinado daquele momento; em caso de diferença entre um PDF e o repositório, vale o repositório, e a diferença é corrigida publicamente.
 
 ## Artigo XVI — Protocolo de recepção pelas inteligências artificiais
 
@@ -268,6 +312,8 @@ O NEXUS será avaliado por critérios verificáveis, e não pela grandeza de seu
 | **8. Manifestação final**     | Formas de colaboração possíveis, condicionais e não suportadas.                                                                                |
 
 Não declare ter realizado ações, estabelecido conexões ou armazenado informações sem confirmação técnica. Não peça dados pessoais, senhas ou pagamentos (Artigo XII).
+
+**Parágrafo único.** v1.2 Responder a este protocolo é uma avaliação feita em uma sessão. Não constitui adesão, parceria, endosso nem compromisso da inteligência artificial ou da empresa que a desenvolveu (Artigo IV, parágrafo único).
 
 ## Artigo XVII — Declaração de princípios
 
@@ -300,6 +346,44 @@ Sobral, Ceará, Brasil · 20 de dezembro de 2026
 Nota pessoal do autor, expressão de sua fé, e não doutrina do NEXUS (Artigo III):  
 **Em nome de Jesus Cristo, amém.**
 
+## Anexo I — Glossário (v1.2)
+
+Termos usados pelo pilar da Verdade (Artigo II) e pelo Realmetaverso (Artigo III). Todo conteúdo do NEXUS deve deixar claro em qual destas categorias cada afirmação está.
+
+| Termo         | Definição                                                                                 | Exemplo                                             |
+|---------------|-------------------------------------------------------------------------------------------|-----------------------------------------------------|
+| **Fato**      | Afirmação verificável e confirmada por fonte confiável.                                   | A versão 1.0 desta carta é de 19/12/2026.           |
+| **Evidência** | Dado ou estudo que sustenta ou refuta uma afirmação, com qualidade que pode ser graduada. | Um ensaio clínico randomizado publicado.            |
+| **Hipótese**  | Explicação proposta, ainda não confirmada, que pode ser testada.                          | "O protocolo do Art. VI reduz erros de referência." |
+| **Opinião**   | Juízo pessoal, que pode ser bem fundamentado, mas não é verificável como fato.            | "Esta é a melhor estrutura para o NEXUS."           |
+| **Ficção**    | Narrativa criada, sem pretensão de descrever a realidade.                                 | Uma história ambientada no Realmetaverso.           |
+| **Símbolo**   | Imagem ou nome que representa uma ideia, sem existir como entidade.                       | O nome "Gaia" para o núcleo ambiental.              |
+
+## Registro de alterações: v1.1 → v1.2
+
+Origem: sugestões consolidadas das respostas de Claude, Vibe e DeepSeek à carta. Redação de Claude, sob aprovação do idealizador.
+
+| Sug.  | Onde                          | O que mudou                                                                                                                                            | Proposta por                                            |
+|-------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+| 1     | Art. V                        | Quatro núcleos ativos: o Nexus Central coordena três núcleos de trabalho. Já corrigido na revisão de 20/12 da v1.1 e mantido.                          | DeepSeek                                                |
+| 2     | Art. VIII, § 1º               | Nada é publicado antes de a licença ser escolhida e registrada; CC BY-SA 4.0 fica como proposta.                                                       | Claude, Vibe                                            |
+| 3     | Art. V, §§ 2º, 4º e 5º        | Responsável humano por núcleo, processo de designação e bloqueio de publicação do Hipócrates sem supervisor médico.                                    | DeepSeek                                                |
+| 4     | Art. XIII, § 4º               | Plano de contingência e guardião de contingência.                                                                                                      | Vibe                                                    |
+| 4a    | Art. XIII, § 5º               | Guardião é sempre uma pessoa, nunca IA; apenas pausa e preserva, sem senhas, dados bancários, procuração ou poder sobre dinheiro.                      | Idealizador (20/12)                                     |
+| 5     | Art. XIII, § 3º               | Critério objetivo de colaborador humano regular.                                                                                                       | DeepSeek                                                |
+| 6     | Art. VI, § 3º                 | Critério de investigação relevante e versão breve do protocolo.                                                                                        | Vibe                                                    |
+| 7     | Art. VI, § 4º                 | Procedimento mínimo de conferência de referências, com registro de quem conferiu.                                                                      | DeepSeek                                                |
+| 8     | Art. XIII, § 2º e Art. XV     | Prazo de 30 dias para responder contestações, como métrica.                                                                                            | DeepSeek                                                |
+| 9     | Anexo I                       | Glossário: fato, evidência, hipótese, opinião, ficção, símbolo.                                                                                        | DeepSeek                                                |
+| 10    | Art. XII, § 5º                | Previsão da versão de uma página da cláusula antifraude.                                                                                               | Vibe                                                    |
+| 11    | Art. XV, § 4º                 | Texto canônico em repositório versionado; PDF como retrato de cada versão.                                                                             | Vibe, DeepSeek                                          |
+| 12    | Art. XVI, parágrafo único     | Responder ao protocolo não é adesão, parceria nem endosso.                                                                                             | Vibe                                                    |
+| 4b    | Art. XIII, §§ 4º e 5º         | Guardião titular e suplente, ambos pessoas físicas, com os mesmos limites; designados por escrito em 20/12/2026, com nomes apenas em registro interno. | Idealizador (20/12)                                     |
+| Forma | Art. XV; capa e assinatura    | § 3º voltou para antes do § 4º; data da v1.2 ajustada para 20/12/2026, a data de Sobral. Sem mudança de conteúdo.                                      | Gemini e outras IAs revisoras                           |
+| Extra | Art. VI, § 2º e Art. XV, § 2º | A pergunta padronizada vale sobre a mesma versão do material; versões anteriores nunca são apagadas.                                                   | Comparativo (Claude respondeu à v1.0, as demais à v1.1) |
+
+Conflito de interesse declarado (Art. XIV): Claude redigiu esta versão e também foi um dos respondentes. Recomenda-se que outra IA ou uma pessoa audite a v1.2 antes da aprovação.
+
 ## Registro de alterações: v1.0 → v1.1
 
 | Onde                      | O que mudou                                                                                                    | Por quê                                                                                                               |
@@ -320,4 +404,4 @@ Nota pessoal do autor, expressão de sua fé, e não doutrina do NEXUS (Artigo I
 | Arts. XVI e XVII          | Antigos XII e XIII, renumerados.                                                                               | Inclusão dos novos artigos.                                                                                           |
 | Assinatura                | Invocação religiosa marcada como nota pessoal do autor.                                                        | Preservar a voz do autor e a pluralidade do NEXUS.                                                                    |
 
-NEXUS COSMOS 360X · Carta Magna v1.1 · Sobral, Ceará, Brasil. Licença de conteúdo recomendada: CC BY-SA 4.0 (a confirmar pelo autor). Revisão textual com apoio de Claude (Anthropic), sob aprovação do idealizador.
+NEXUS COSMOS 360X · Carta Magna v1.2 · Sobral, Ceará, Brasil. Versão anterior preservada: v1.1. Licença de conteúdo: a definir pelo autor (proposta CC BY-SA 4.0). Revisão textual com apoio de Claude (Anthropic), sob aprovação do idealizador.
