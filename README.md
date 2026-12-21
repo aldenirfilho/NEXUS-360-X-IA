@@ -8,15 +8,21 @@ O NEXUS COSMOS 360X é um **método de trabalho conduzido por pessoas**, com apo
 
 > ⚠️ **O NEXUS nunca pede dinheiro, senha ou investimento.** Leia a [página antifraude](ANTIFRAUDE.md).
 
+## 🌐 Site
+
+**Junção das IAs** (pasta [`docs/`](docs/)): página inicial, Carta Magna v1.3, Decreto do Tratado e Antifraude, com links para o [Realmetaverso](https://aldenirfilho.github.io/realmetaverso/) e o [AldenirMed 360X](https://aldenirfilho.github.io/aldenirmed89/). Endereço depois de ativar o GitHub Pages: https://aldenirfilho.github.io/NEXUS-360-X-IA/
+
 ## O que está aqui
 
 | Arquivo | O que é |
 |---|---|
 | [`CARTA.md`](CARTA.md) | **Texto canônico** da versão vigente, **v1.3** (edição Marco 21/12/2026). |
+| [`DECRETO.md`](DECRETO.md) | Decreto do Tratado: comunicado de encerramento da v1.3 (Marco 21/12/2026). |
 | [`ANTIFRAUDE.md`](ANTIFRAUDE.md) | Cláusula antifraude (Art. XII) em uma página, para divulgação. |
 | [`CHANGELOG.md`](CHANGELOG.md) | Histórico das versões, da v1.0 à v1.3. |
 | [`versoes/`](versoes/) | Versões anteriores preservadas, sem alteração de conteúdo: v1.0, v1.1, v1.2. |
 | [`pdf/`](pdf/) | Retrato assinado de cada versão em PDF (v1.1, v1.2, v1.3). |
+| [`docs/`](docs/) | Site Junção das IAs (HTML). Gerado por [`tools/build_site.py`](tools/build_site.py). |
 | [`LICENSE.md`](LICENSE.md) | Carta em **CC BY-ND 4.0**; conteúdo educativo em **CC BY-SA 4.0**; Realmetaverso com direitos reservados. |
 
 ## Regras do repositório

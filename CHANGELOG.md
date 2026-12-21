@@ -2,7 +2,14 @@
 
 Formato: cada versão traz a data (horário de Sobral, UTC-3), o resumo do que mudou e onde está o registro completo. Versões anteriores nunca são apagadas (Art. XV, § 2º). Os registros detalhados, artigo por artigo, ficam no fim de [`CARTA.md`](CARTA.md).
 
-## [Não publicado]
+## [Site] · 21/12/2026
+
+- Repositório publicado em https://github.com/aldenirfilho/NEXUS-360-X-IA.
+- Site **Junção das IAs** em `docs/`: início, Carta Magna v1.3 (página oficial), Decreto do Tratado e Antifraude, com links para o Realmetaverso e o AldenirMed 360X.
+- `DECRETO.md`: comunicado de encerramento da v1.3 em Markdown.
+- `tools/build_site.py`: gera o site a partir dos arquivos do repositório.
+
+## [Preparação] · 21/12/2026
 
 - Repositório preparado com a v1.3 como texto canônico.
 - **21/12/2026: licenças escolhidas pelo idealizador** (Art. VIII, § 1º), conforme a proposta da v1.3: Carta em CC BY-ND 4.0, conteúdo educativo em CC BY-SA 4.0, ficção e identidade visual do Realmetaverso com direitos reservados. Ver [`LICENSE.md`](LICENSE.md). A escolha foi registrada no próprio Art. VIII, § 1º da v1.3, como preenchimento de pendência, sem reabrir a edição.
