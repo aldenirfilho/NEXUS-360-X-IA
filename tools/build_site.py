@@ -24,6 +24,7 @@ DOCS = ROOT / "docs"
 REPO_URL = "https://github.com/aldenirfilho/NEXUS-360-X-IA"
 
 LINKS = {
+    "soberania": "soberania-produtiva/",
     "paradoxos": "https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/ciencia-fe-e-futuro/",
     "realmetaverso": "https://aldenirfilho.github.io/realmetaverso/",
     "aldenirmed360x": "https://aldenirfilho.github.io/aldenirmed89/",
@@ -152,6 +153,8 @@ def build_index():
  <div class="cards">
 """ + link_card("realmetaverso", "Realmetaverso",
                 "Universo de fantasia gratuito do Projeto 360X: livros, guildas, diários oficiais e galeria (Art. III). A ficção é sempre identificada como ficção.") \
+        + link_card("soberania", "Soberania Produtiva 360X",
+                    "Revise a ficha de três peças do piloto proposto para Sobral. Confira custos, qualidade e evidências antes de ampliar.") \
         + link_card("paradoxos", "Paradoxos Inexoráveis",
                     "Ciência, fé e previsões em 17 paradoxos. Simule o alcance de um aviso e use os artigos III, VI e XI para revisar as conclusões.") \
         + link_card("aldenirmed360x", "ALDENIRMED360X",

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soberania Produtiva 360X · Sobral · NEXUS 360X</title>
+<meta name="description" content="Recalcule a cobertura das três peças. Compare qualidade, custo e evidências antes de levar a decisão à oficina.">
+<link rel="stylesheet" href="tela.css">
+<script defer src="modelo.js"></script><script defer src="revisao.js"></script>
+</head><body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap"><a class="brand" href="../">NEXUS 360X</a><nav aria-label="Nesta missão"><a href="#revisar">Revisar ficha</a><a href="../carta.html#vi">Carta Magna</a><a href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/soberania-produtiva/#teste">Simulador</a></nav></div></header>
+<main id="conteudo">
+<div class="intro">
+<img src="cena5.webp" alt="Equipe examina peças e registros ao redor de uma mesa em Sobral." fetchpriority="high">
+<div class="wrap"><div class="lead"><div class="ey">Missão Soberania Produtiva 360X</div>
+<h1>Quem decide <em>se o piloto cresce?</em></h1><p>Recalcule a cobertura das três peças. Compare qualidade, custo e evidências antes de levar a decisão à oficina.</p>
+<div class="actions"><a class="btn" href="#revisar">Conferir ficha</a><a href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/soberania-produtiva/#teste">Criar uma ficha ↗</a></div>
+<div class="hero-note">Sobral, CE &nbsp; / &nbsp; Piloto proposto &nbsp; / &nbsp; 22.12.2026</div>
+</div></div></div>
+<div class="wrap">
+<noscript>Ative o JavaScript para fazer os cálculos locais. O roteiro de leitura continua disponível abaixo.</noscript>
+<section class="block" id="protocolo"><div class="ey">Carta NEXUS COSMOS v1.3 • artigos V e VI</div>
+<h2>Dois olhares sobre a mesma ficha</h2>
+<p>O exercício adapta a revisão independente da <a href="../carta.html#vi">Carta Magna</a> ao piloto de 90 dias em Sobral. As funções abaixo são propostas para a equipe da oficina. O site faz a conta com os valores que você informa.</p>
+<div class="grid">
+<div class="box"><span class="index">01 · NEXUS CENTRAL</span><h3>Preparar o registro</h3><p>Congele os dados iniciais e finais. Entregue as mesmas evidências a duas pessoas, sem mostrar a conclusão de uma à outra.</p></div>
+<div class="box"><span class="index">02 · VERITAS</span><h3>Conferir as fontes</h3><p>Um revisor verifica especificações, falhas e garantia. O outro refaz as contas com cotações, fabricante, rotas e ordens de serviço.</p></div>
+<div class="box"><span class="index">03 · MNEMOSYNE</span><h3>Preservar a decisão</h3><p>Compare as conclusões. Anote divergências, justificativas, versões e data da próxima revisão. Um substituto deve conseguir refazer o cálculo.</p></div></div></section>
+<section class="block" id="revisar"><div class="ey">Revisão local • dia 90</div><h2>O que a oficina pode demonstrar?</h2>
+<p>Na <a href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/soberania-produtiva/#teste">oficina dos Paradoxos Inexoráveis</a>, baixe a ficha JSON com atraso adicional zero. Abra o arquivo aqui. Cada nova ficha substitui a anterior e limpa a revisão. Salve o parecer antes de trocar.</p>
+<div class="actions"><label class="pick">Abrir ficha da oficina<input type="file" id="arquivo" accept=".json,application/json"></label><a href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/soberania-produtiva/#teste">Voltar ao simulador</a></div>
+<p id="estado" role="status"></p><p id="contagem">Aguardando uma ficha.</p>
+<div class="grid"><div class="box"><h3>Rolamento</h3><p class="small" id="linha0">Sem registro.</p></div>
+<div class="box"><h3>Correia</h3><p class="small" id="linha1">Sem registro.</p></div>
+<div class="box"><h3>Sensor</h3><p class="small" id="linha2">Sem registro.</p></div></div>
+<form id="revisao" autocomplete="off"><fieldset id="campos" disabled>
+<legend>Comparação do mesmo período</legend>
+<div class="pair"><label>Custos adicionais totais em reais<input type="number" step="0.01" min="0" max="1000000000" id="custo" inputmode="decimal"></label>
+<label>Perda evitada estimada com documentos, em reais<input type="number" step="0.01" min="0" max="1000000000" id="beneficio" inputmode="decimal"></label></div>
+<p class="dim">Sem base para estimar, deixe em branco. Marque somente o que a equipe conseguiu confirmar.</p>
+<label><input id="tecnico" type="checkbox">O primeiro revisor conferiu as peças e validou a adequação técnica das opções contadas.</label>
+<label><input id="revisor" type="checkbox">O segundo revisor refez a comparação de forma independente e verificou origens, rotas, prazos e custos.</label>
+<label><input id="qualidade" type="checkbox">A taxa de falhas não piorou em condições de uso comparáveis e a garantia foi preservada.</label>
+<label><input id="incidente" type="checkbox">Um atraso real e o atendimento alternativo estão documentados, sem contar a mesma perda duas vezes.</label>
+<label><input id="consenso" type="checkbox">Os pareceres e as divergências foram arquivados e todas as dúvidas decisivas foram resolvidas.</label>
+</fieldset></form>
+<p class="res" id="saldo">Saldo em aberto.</p>
+<output class="result" id="parecer" aria-live="polite"></output><ul id="faltas"></ul>
+<div class="actions"><button id="salvar" type="button" disabled>Baixar parecer JSON</button><button id="imprimir" type="button" class="light">Imprimir revisão</button></div>
+<p class="dim">O parecer inclui a ficha, as verificações e os valores em centavos. Para repetir a revisão, conserve a ficha original. Nada é enviado aos núcleos do NEXUS. O navegador não mantém um histórico do formulário.</p>
+</section>
+<section class="block"><div class="ey">Critérios propostos • a decisão é da oficina</div><h2>O que entra na conta?</h2>
+<details open><summary>Como estimar uma perda evitada?</summary>
+<p>Compare a data real da entrega usual, a data em que o estoque acabaria e a data em que a alternativa passou a funcionar. Considere somente as horas de produção que ficariam descobertas sem a alternativa. Desconte a produção recuperada depois.</p>
+<p>Multiplique as horas justificadas pela margem de contribuição por hora, ou seja, pela receita da produção menos os custos variáveis correspondentes. Registre a incerteza e use a estimativa conservadora. Uma simulação de atraso não comprova esse valor.</p></details>
+<details open><summary>O que incluir no custo?</summary><p>Some a diferença de preço entregue, testes, horas da equipe, manutenção e armazenagem adicionais, sem repetir frete embutido. Compare tudo no mesmo período de 90 dias.</p>
+<p><strong>Exemplo fictício.</strong> Se duas horas recuperadas valerem R$ 80 cada e a alternativa custar mais R$ 120, o saldo estimado será de R$ 40. Se apenas uma hora for justificável, o saldo será negativo em R$ 40.</p></details>
+<details><summary>Como resolver discordâncias?</summary><p>Registre a pergunta, os dois pareceres independentes e a fonte de cada estimativa. Peça a quem responde pela oficina que decida o que precisa ser medido de novo. Preserve as duas versões e a justificativa. Adie a expansão enquanto houver uma dúvida decisiva.</p></details>
+<details><summary>Quando encerrar ou tentar outro ciclo?</summary><p>Interrompa diante de risco técnico ou desistência da oficina. Volte à coleta se faltar documentação. Só considere repetir se a cobertura subir sem perda anterior, com qualidade preservada, saldo positivo documentado e duas revisões concluídas.</p></details>
+<p>O formulário verifica coerência e aritmética. Não autentica documentos, não homologa fornecedores e não autoriza compras. Mantenha os arquivos em local restrito.</p>
+<a href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/soberania-produtiva/Soberania-Produtiva-360X.pdf">Consultar o caderno ilustrado da missão em PDF</a>
+</section>
+</div></main>
+<footer><div class="wrap"><div class="ey">Soberania Produtiva 360X &nbsp; / &nbsp; edição 1.0</div>
+<p>Projeto educacional gratuito. As gravuras e o caso são fictícios. Não há oficina inscrita, parceria formalizada ou economia comprovada nesta edição.</p>
+<nav aria-label="Conexões"><a href="https://aldenirfilho.github.io/realmetaverso/#piloto-sobral">Realmetaverso em Sobral</a><a href="https://aldenirfilho.github.io/projeto-360x-mundo/portal-do-acarau.html">Portal do Acaraú</a><a href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/soberania-produtiva/#paradoxos">Paradoxos Inexoráveis</a><a href="../">NEXUS 360X</a><a href="#conteudo">Voltar ao topo ↑</a></nav>
+</div></footer></body></html>
