@@ -78,6 +78,11 @@ class SEOTest(unittest.TestCase):
                 self.assertEqual(page.meta["og:title"], [page.title])
                 self.assertEqual(page.meta["og:description"], description)
 
+    def test_wiki_backlink(self):
+        home = Page(public_file(""))
+        wiki = "https://aldenirfilho.github.io/realmetaverso/wiki/"
+        self.assertEqual(home.links.count(wiki), 1)
+
     def test_relative_links_and_anchors(self):
         for url in PUBLIC_URLS:
             path = public_file(url)
