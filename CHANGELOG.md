@@ -2,6 +2,13 @@
 
 Formato: cada versão traz a data (horário de Sobral, UTC-3), o resumo do que mudou e onde está o registro completo. Versões anteriores nunca são apagadas (Art. XV, § 2º). Os registros detalhados, artigo por artigo, ficam no fim de [`CARTA.md`](CARTA.md).
 
+## [Site · Busca] · 31/12/2026
+
+- Metadados de busca e compartilhamento (descrição, URL canônica e Open Graph) nas cinco páginas públicas do site.
+- Mapa XML gerado a partir de uma lista explícita de páginas públicas, para submissão aos buscadores; a indexação é decisão de cada mecanismo de busca.
+- Links de início apontam à URL canônica. O gerador mantém as melhorias ao reconstruir o site.
+- O texto da Carta Magna v1.3, seus arquivos canônicos, as versões anteriores e as cláusulas antifraude permanecem inalterados.
+
 ## [Site] · 21/12/2026
 
 - Repositório publicado em https://github.com/aldenirfilho/NEXUS-360-X-IA.

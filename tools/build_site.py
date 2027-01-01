@@ -18,10 +18,12 @@ import html
 import pathlib
 import re
 import subprocess
+import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 REPO_URL = "https://github.com/aldenirfilho/NEXUS-360-X-IA"
+SITE_URL = "https://aldenirfilho.github.io/NEXUS-360-X-IA/"
 
 LINKS = {
     "soberania": "soberania-produtiva/",
@@ -37,6 +39,10 @@ PAGES = [
     ("antifraude.html", "Antifraude"),
 ]
 
+# Somente páginas públicas do site; não inclui dados privados, versões
+# arquivadas, arquivos auxiliares ou conteúdos ainda em preparação.
+PUBLIC_URLS = ("", "carta.html", "decreto.html", "antifraude.html", "soberania-produtiva/")
+
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700'
          '&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">')
@@ -46,7 +52,8 @@ def topbar(current):
     items = []
     for href, label in PAGES:
         cur = ' aria-current="page"' if href == current else ""
-        items.append(f'<a href="{href}"{cur}>{label}</a>')
+        target = "./" if href == "index.html" else href
+        items.append(f'<a href="{target}"{cur}>{label}</a>')
     items.append(f'<a href="{REPO_URL}">GitHub</a>')
     return ('<div class="topbar"><div class="wrap"><span class="brand">NEXUS COSMOS 360X · '
             'Junção das IAs</span>' + "".join(items) + "</div></div>")
@@ -59,6 +66,22 @@ FOOTER = ('<footer><div class="wrap">NEXUS COSMOS 360X · Junção das IAs · So
           f'Texto canônico: <a href="{REPO_URL}">repositório no GitHub</a>.</div></footer>')
 
 
+def seo_head(current, title, desc):
+    """Metadados padrão para descoberta, links compartilhados e URL canônica."""
+    url = SITE_URL + ("" if current == "index.html" else current)
+    return "\n".join((
+        f'<meta name="description" content="{html.escape(desc)}">',
+        '<meta name="robots" content="index, follow">',
+        f'<link rel="canonical" href="{html.escape(url)}">',
+        '<meta property="og:type" content="website">',
+        '<meta property="og:site_name" content="NEXUS COSMOS 360X">',
+        '<meta property="og:locale" content="pt_BR">',
+        f'<meta property="og:title" content="{html.escape(title)}">',
+        f'<meta property="og:description" content="{html.escape(desc)}">',
+        f'<meta property="og:url" content="{html.escape(url)}">',
+    ))
+
+
 def page(current, title, body, desc):
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
@@ -66,7 +89,7 @@ def page(current, title, body, desc):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
-<meta name="description" content="{html.escape(desc)}">
+{seo_head(current, title, desc)}
 {FONTS}
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -184,11 +207,40 @@ def build_md_page(src, out, title, sub, desc):
 def build_carta():
     src = DOCS / "carta.html"
     t = src.read_text(encoding="utf-8")
-    t = re.sub(r'<div class="topbar">.*?</div></div>\n?', "", t, flags=re.S)
+    t = re.sub(r'<div class="topbar">.*?</div></div>\s*', "", t, count=1, flags=re.S)
     if 'href="assets/style.css"' not in t:
         t = t.replace("</head>", '<link rel="stylesheet" href="assets/style.css">\n</head>', 1)
-    t = re.sub(r"<body([^>]*)>", lambda m: f"<body{m.group(1)}>\n{topbar('carta.html')}\n", t, count=1)
+    t = re.sub(r"<body([^>]*)>\s*", lambda m: f"<body{m.group(1)}>\n{topbar('carta.html')}\n", t, count=1)
+    t = refresh_seo(t, "carta.html",
+                    "Carta Magna NEXUS COSMOS 360X v1.3 Marco 21/12/2026",
+                    "Carta Magna NEXUS COSMOS 360X v1.3: aliança pela preservação da humanidade, cooperação entre pessoas e IAs, governança, ética e antifraude.")
     src.write_text(t, encoding="utf-8")
+
+
+def refresh_seo(content, current, title, desc):
+    # Páginas de HTML aprovado ou mantidas separadamente: somente o cabeçalho
+    # de metadados é atualizado; texto e conteúdo da página ficam preservados.
+    content = re.sub(r'^(?:<meta name="(?:description|robots)"|<meta property="og:[^"]+"|<link rel="canonical")[^>]*>\n?',
+                     '', content, flags=re.M)
+    return content.replace("</title>", "</title>\n" + seo_head(current, title, desc), 1)
+
+
+def build_soberania():
+    src = DOCS / "soberania-produtiva" / "index.html"
+    content = src.read_text(encoding="utf-8")
+    content = refresh_seo(content, "soberania-produtiva/",
+                          "Soberania Produtiva 360X · Sobral · NEXUS 360X",
+                          "Recalcule a cobertura das três peças no piloto proposto de Soberania Produtiva 360X em Sobral. Compare qualidade, custo e evidências antes da decisão.")
+    src.write_text(content, encoding="utf-8")
+
+
+def build_sitemap():
+    root = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
+    for path in PUBLIC_URLS:
+        entry = ET.SubElement(root, "url")
+        ET.SubElement(entry, "loc").text = SITE_URL + path
+    ET.indent(root, space="  ")
+    (DOCS / "sitemap.xml").write_bytes(ET.tostring(root, encoding="utf-8", xml_declaration=True) + b"\n")
 
 
 if __name__ == "__main__":
@@ -202,4 +254,6 @@ if __name__ == "__main__":
                   "O NEXUS COSMOS 360X nunca pede dinheiro, senha ou investimento",
                   "Cláusula antifraude da Carta Magna NEXUS COSMOS 360X (Art. XII) em uma página.")
     build_carta()
+    build_soberania()
+    build_sitemap()
     print("site gerado em", DOCS)
