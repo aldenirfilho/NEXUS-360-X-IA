@@ -29,6 +29,7 @@ LINKS = {
     "soberania": "soberania-produtiva/",
     "paradoxos": "https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/ciencia-fe-e-futuro/",
     "realmetaverso": "https://aldenirfilho.github.io/realmetaverso/",
+    "wiki": "https://aldenirfilho.github.io/realmetaverso/wiki/",
     "aldenirmed360x": "https://aldenirfilho.github.io/aldenirmed89/",
 }
 
@@ -176,6 +177,8 @@ def build_index():
  <div class="cards">
 """ + link_card("realmetaverso", "Realmetaverso",
                 "Universo de fantasia gratuito do Projeto 360X: livros, guildas, diários oficiais e galeria (Art. III). A ficção é sempre identificada como ficção.") \
+        + link_card("wiki", "Wiki Realmetaverso 360X",
+                    "Enciclopédia autoral gratuita: história, axiomas, literatura, guildas, Diários Oficiais e conexões do Ecossistema 360X. Não é a Wikipédia.") \
         + link_card("soberania", "Soberania Produtiva 360X",
                     "Revise a ficha de três peças do piloto proposto para Sobral. Confira custos, qualidade e evidências antes de ampliar.") \
         + link_card("paradoxos", "Paradoxos Inexoráveis",
